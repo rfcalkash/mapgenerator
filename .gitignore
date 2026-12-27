@@ -1,0 +1,21 @@
+# Build results
+bin/
+obj/
+out/
+
+# Generated map artifacts
+output/
+
+# Local tool caches
+.nuget/
+.dotnet/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+.DS_Store

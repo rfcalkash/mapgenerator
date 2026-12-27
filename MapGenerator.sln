@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityMapGenerator", "src\CityMapGenerator\CityMapGenerator.csproj", "{AEE73386-9945-4A22-AEF4-C370D8093950}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityMapGenerator.Demo", "samples\CityMapGenerator.Demo\CityMapGenerator.Demo.csproj", "{6D4AD915-4448-4E97-A413-2AF6ACD5D485}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityMapGenerator.Tests", "tests\CityMapGenerator.Tests\CityMapGenerator.Tests.csproj", "{ADA11F1B-C295-4A87-8590-A2C0C86AE0A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEE73386-9945-4A22-AEF4-C370D8093950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE73386-9945-4A22-AEF4-C370D8093950}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE73386-9945-4A22-AEF4-C370D8093950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE73386-9945-4A22-AEF4-C370D8093950}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D4AD915-4448-4E97-A413-2AF6ACD5D485}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D4AD915-4448-4E97-A413-2AF6ACD5D485}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D4AD915-4448-4E97-A413-2AF6ACD5D485}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D4AD915-4448-4E97-A413-2AF6ACD5D485}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADA11F1B-C295-4A87-8590-A2C0C86AE0A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADA11F1B-C295-4A87-8590-A2C0C86AE0A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADA11F1B-C295-4A87-8590-A2C0C86AE0A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADA11F1B-C295-4A87-8590-A2C0C86AE0A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
